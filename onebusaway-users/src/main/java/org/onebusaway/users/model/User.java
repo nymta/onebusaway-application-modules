@@ -106,7 +106,7 @@ public class User extends IdentityBean<Integer> {
   @Column(columnDefinition = "BIT", length = 1)
   private boolean temporary;
 
-  @Lob
+  @Column(length = 1000)
   private UserProperties properties;
 
   @ManyToMany(fetch = FetchType.EAGER)

@@ -61,6 +61,7 @@
    				<prop key="hibernate.order_inserts">true</prop>  
    				<prop key="hibernate.order_updates">true</prop>
                 <prop key="javax.persistence.validation.mode">none</prop> <!-- disable validation temporarily -->
+                <prop key="hibernate.dialect">org.hibernate.dialect.HSQLDialect</prop>
             </props>
         </property>
     </bean>

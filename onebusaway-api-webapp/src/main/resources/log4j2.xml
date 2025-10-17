@@ -21,9 +21,7 @@
 
 	<!-- 0 or more appender elements -->
 	<Appenders>
-		<RollingFile name="ROLL" fileName="/var/log/tomcat8/api-webapp.log"
-					 filePattern="/var/log/tomcat8/api-webapp.%d{yyyy-MM-dd}-%i.log.gz">
-			<PatternLayout>
+        <RollingFile name="ROLL" fileName="/Users/jongrafmta/code/otp-data/oba-logs/api-webapp.log"                     filePattern="/Users/jongrafmta/code/otp-data/oba-logs/api-webapp.%d{yyyy-MM-dd}-%i.log.gz">			<PatternLayout>
 				<Pattern>%d{ISO8601} %-5p [%F:%L] : %m%n</Pattern>
 			</PatternLayout>
 			<Policies>
